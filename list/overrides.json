@@ -1,0 +1,36 @@
+{
+  "_why": "Our own labels on top of UAD-ng. Keep = cannot be picked. Each entry names its source. Edit here, then run build_list.py.",
+  "keep": {
+    "com.android.systemui": "Draws the status bar, notifications and navigation. Removing it leaves a black screen.",
+    "com.android.settings": "The Settings app. Without it nothing on the phone can be changed.",
+    "com.android.providers.settings": "Stores every setting. Removing it stops the phone from starting.",
+    "com.android.packageinstaller": "Installs and removes apps, including restoring the ones you removed.",
+    "com.google.android.packageinstaller": "Installs and removes apps, including restoring the ones you removed.",
+    "com.android.permissioncontroller": "Asks and keeps app permissions. Removing it breaks every permission prompt.",
+    "com.google.android.permissioncontroller": "Asks and keeps app permissions. Removing it breaks every permission prompt.",
+    "com.android.shell": "The shell Bloat Ban uses to remove and restore apps. Without it nothing can come back.",
+    "com.android.phone": "Calls and mobile data.",
+    "com.android.ext.services": "System services for notifications and text. Reported to stop phones from starting (UAD issue 194, XDA).",
+    "com.google.android.ext.services": "System services for notifications and text. Reported to stop phones from starting on Samsung A52s and Pixel 4a (UAD issue 194).",
+    "com.android.networkstack": "Wi-Fi and mobile network setup. Wi-Fi stops working without it.",
+    "com.google.android.networkstack": "Wi-Fi and mobile network setup. Wi-Fi stops working without it (OnePlus 12 report).",
+    "com.miui.securitycenter": "Xiaomi security and app permissions. Reported to stop HyperOS phones from starting.",
+    "com.miui.guardprovider": "Xiaomi security backend. Reported to stop HyperOS phones from starting.",
+    "com.miui.securityadd": "Xiaomi security backend. Reported to stop HyperOS phones from starting.",
+    "moe.shizuku.privileged.api": "Shizuku. If Bloat Ban connects through it, removing it cuts the connection.",
+    "com.zanoshky.bloatban": "Bloat Ban itself.",
+    "com.miui.screenshot": "Takes screenshots on Xiaomi phones. Without it the screenshot keys and gesture do nothing (seen on a Xiaomi 11T, Android 14, 2026-12-06).",
+    "miui.systemui.plugin": "Draws the Control Center and the quick toggles on Xiaomi phones. Without it pulling down shows notifications only."
+  },
+  "careful": {
+    "com.heytap.mcs": "Push messages on Oppo, OnePlus and Realme. Notifications from many apps can stop arriving.",
+    "com.motorola.paks": "Protected by Motorola; Android usually refuses to remove it."
+  },
+  "add": {
+    "com.google.android.safetycore": [
+      "Google",
+      "Safe",
+      "Android System SafetyCore. Installed by Google Play from February 2025. Scans images on the phone to flag sensitive content in Google Messages. Nothing else needs it."
+    ]
+  }
+}

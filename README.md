@@ -33,4 +33,6 @@ This repo is the public home for Bloat Ban users: the user guide, bug reports an
 | [FAQ](https://zanoshky.github.io/bloat-ban-app/faq.html) | Short answers |
 | [Report a bug](https://zanoshky.github.io/bloat-ban-app/report.html) | What to include in a good report |
 
+The app list Bloat Ban ships, and the script that builds it from [UAD-ng](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation), is in [list](list) under the GPL 3.0.
+
 The guide source is plain HTML in [docs](docs). Contact: support@zanoski.com. The guide is licensed CC BY 4.0, see [LICENSE](LICENSE).

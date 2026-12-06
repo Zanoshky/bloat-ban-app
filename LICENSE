@@ -9,6 +9,10 @@ Marko Zanoski, link to the license, and say if you made changes.
 Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
 Summary: https://creativecommons.org/licenses/by/4.0/
 
+The app list in the list folder is not covered by this license: it is an edited copy of
+Universal Android Debloater Next Generation's list and stays under the GNU General Public
+License, version 3 (list/COPYING).
+
 The Bloat Ban app itself, its code, its name and its icon are proprietary
 and are not covered by this license. Bloat Ban is free on Google Play, with a one time Pro:
 https://play.google.com/store/apps/details?id=com.zanoshky.bloatban
