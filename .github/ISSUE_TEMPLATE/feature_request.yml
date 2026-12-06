@@ -1,0 +1,56 @@
+name: Feature request
+description: An idea for something Bloat Ban could do.
+title: "[idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What you want
+      description: Describe the feature in a few lines.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What would it help you do? A real example helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: "Which screen?"
+      options:
+        - Scan
+        - Apps, the list and its filters (Show, Label, From)
+        - An app page
+        - Review and remove flow
+        - Done page
+        - Bans
+        - Settings
+        - Connection or pairing
+        - Restore points and lists
+        - Users and work profile
+        - Background report
+        - Notifications or ban alerts
+        - Widgets and tiles
+        - Bloat Ban Pro
+        - Help
+        - First run
+        - Home screen widget or Quick Settings tile
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Pictures or links
+      description: A sketch, a screenshot or a link to something similar.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I searched the open issues and this idea is not there yet.
+          required: true

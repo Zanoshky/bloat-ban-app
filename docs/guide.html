@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide · Bloat Ban user guide</title>
+<meta name="description" content="How Bloat Ban works from A to Z: connecting, the four labels, removing and restoring apps, bans, restore points, Pro and settings.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Guide · Bloat Ban user guide">
+<meta property="og:description" content="How Bloat Ban works from A to Z: connecting, the four labels, removing and restoring apps, bans, restore points, Pro and settings.">
+<meta property="og:image" content="img/shot-3.webp">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="index.html"><img src="img/icon-192.png" alt="" width="32" height="32"><span>Bloat Ban</span></a>
+  <nav aria-label="Guide pages"><ul><li><a href="index.html">home</a></li><li><a href="guide.html" aria-current="page">guide</a></li><li><a href="cookbook.html">cookbook</a></li><li><a href="runbook.html">fixes</a></li><li><a href="faq.html">faq</a></li><li><a href="report.html">report a bug</a></li></ul></nav>
+</header>
+<div class="wrap">
+<main id="main">
+<div class="eyebrow">guide</div>
+<h1>Guide</h1>
+<div class="underline" aria-hidden="true"></div>
+<p class="lede">Everything Bloat Ban does, in the order you meet it.</p>
+<nav class="toc" aria-label="On this page"><ul><li><a href="#what">What it does</a></li><li><a href="#need">Before you start</a></li><li><a href="#connect">Connecting</a></li><li><a href="#scan">Scan</a></li><li><a href="#apps">Apps</a></li><li><a href="#labels">The four labels</a></li><li><a href="#remove">Removing, turning off, resetting</a></li><li><a href="#restore">Restoring</a></li><li><a href="#bans">Bans</a></li><li><a href="#settings">Settings</a></li><li><a href="#pro">Pro</a></li><li><a href="#safety">Safety</a></li></ul></nav>
+<section class="card" id="what" aria-labelledby="what-h"><h2 id="what-h">What it does</h2>
+<p>Bloat Ban reads your phone, finds the apps that came with it, and says in plain words what each one does and what stops working without it. You pick what goes. It removes the apps for you, checks that Android really did it, and keeps a way back.</p>
+<p>It has four tabs along the bottom: <b>Scan</b>, <b>Apps</b>, <b>Bans</b> and <b>Settings</b>.</p><div class="shots"><figure><img src="img/shot-3.webp" width="270" height="570" alt="The Apps tab with labels and a selection"><figcaption>The Apps tab with labels and a selection</figcaption></figure><figure><img src="img/shot-6.webp" width="270" height="570" alt="The review sheet before a removal"><figcaption>The review sheet before a removal</figcaption></figure></div>
+</section>
+<section class="card" id="need" aria-labelledby="need-h"><h2 id="need-h">Before you start</h2>
+<ul class="dots"><li>Android 10 or newer.</li><li>Developer options on. Open Settings, About phone and tap Build number 7 times. Bloat Ban shows this as step one.</li><li>For Android 11 and newer, a Wi-Fi network. Wireless debugging needs any Wi-Fi, with no internet needed.</li><li>For Android 10, a computer once after each restart, because Android 10 has no wireless debugging.</li></ul>
+</section>
+<section class="card" id="connect" aria-labelledby="connect-h"><h2 id="connect-h">Connecting</h2>
+<p>Bloat Ban changes apps through the same tool a computer uses over a cable. It is called wireless debugging when it runs over Wi-Fi. Bloat Ban pairs with it once on this phone, so no computer is needed. It works on this phone only.</p>
+<p>The Connection page offers three ways. <b>Pair on this phone</b> is recommended. <b>Shizuku</b> is for people who already run it. <b>Root</b> is for rooted phones.</p>
+<h3>Pair on this phone, Android 11 and newer</h3>
+<ol class="steps"><li><b>Developer options on.</b> The step ticks itself once Android confirms it.</li><li><b>On Wi-Fi.</b> Any Wi-Fi works.</li><li><b>Type the pairing code.</b> Open Wireless debugging, tap <b>Pair with code</b>, then type the 6 digits into Bloat Ban's notification. The code goes in the notification, not in a box on the page, so you do not switch back and forth.</li><li><b>Connected.</b> Bloat Ban can now remove and restore apps.</li></ol>
+<div class="shots"><figure><img src="img/shot-2.webp" width="270" height="570" alt="The four pairing steps"><figcaption>The four pairing steps</figcaption></figure></div>
+<h3>Connect on this phone, Android 10</h3>
+<ol class="steps"><li>Turn on USB debugging in Developer options.</li><li>Plug the phone into a computer and run <code>adb tcpip 5555</code> once. Run it again after every restart.</li><li>Android asks once to allow USB debugging for Bloat Ban. Tick <b>Always allow from this computer</b>, then tap <b>Allow</b>. Nothing is typed in Bloat Ban.</li></ol>
+<h3>After a restart</h3>
+<p>A restart switches the connection off. On Settings, Connection, the <b>After a restart</b> card has <b>Turn wireless debugging back on</b>, which switches it on again by itself when you are on Wi-Fi, so pairing is not needed again. It uses a permission Android calls write secure settings, which you give once through the connection. <b>Turn it off again when done</b> switches it off when you leave the app, only if Bloat Ban turned it on. On a network Android has not seen before it may ask once to allow wireless debugging. Tick <b>Always allow</b> and it will not ask again there.</p>
+<p>The Scan screen shows <b>Connected</b> and how, or <b>Not connected</b>. Tap it to connect. The Connection page also links to setup steps for every phone maker.</p>
+</section>
+<section class="card" id="scan" aria-labelledby="scan-h"><h2 id="scan-h">Scan</h2>
+<p>The first tab reads your phone for a few seconds, then gives a verdict, such as <b>12 apps are safe to remove</b>. Under it are counts: preinstalled apps, data you can clear, apps that start at boot, apps never opened. <b>Review safe apps</b> opens the list. <b>Scan again</b> reads the phone again.</p>
+<p><b>One tap presets</b> turn a choice into a ready list, which you still review before anything is removed: <b>Safe only</b>, <b>Balanced</b> (Safe, plus Careful apps you never open) and <b>Carrier apps</b> are free. <b>Remove Google apps</b> (it keeps Play services and Play Store working) and your phone maker's clean preset are <span class="pro">Pro</span>.</p>
+<p><b>Since your last visit</b> lists apps that were installed again or turned on again.</p>
+</section>
+<section class="card" id="apps" aria-labelledby="apps-h"><h2 id="apps-h">Apps</h2>
+<p>The second tab lists everything. Three tabs at the top: <b>Preinstalled</b>, <b>Removed</b> and <b>Turned off</b>. Under them are three filter fields:</p>
+<ul class="dots"><li><b>Show</b>: which apps. Still on the phone, Removed (one tap from coming back), or Turned off.</li><li><b>Label</b>: All labels, Safe, Careful, Expert or Keep.</li><li><b>From</b>: who put it there (Google, a phone maker, your carrier, Misc, Anyone), and More filters: Never opened (not used in the past year, needs usage access to know) and Starts at boot.</li></ul>
+<p>Search finds names, packages and what each app does. Tick several apps and the bar at the bottom offers <b>Turn off</b> and <b>Remove</b>.</p>
+<p>Tap an app to open its page: <b>What it does</b>, <b>What stops working</b> and <b>Checked on your phone</b>. The checks look at your own phone: who needs the app, whether it starts at boot, whether you ever open it.</p>
+</section>
+<section class="card" id="labels" aria-labelledby="labels-h"><h2 id="labels-h">The four labels</h2>
+<table><thead><tr><th>Label</th><th>Meaning</th></tr></thead><tbody>
+<tr><td><b>Safe</b></td><td>Fine to remove on most phones.</td></tr>
+<tr><td><b>Careful</b></td><td>Something that uses it may stop working.</td></tr>
+<tr><td><b>Expert</b></td><td>Android or things you use may stop working. To unlock the keys you type <code>REMOVE</code>.</td></tr>
+<tr><td><b>Keep</b></td><td>Needed to run the phone. Leave it. Keep apps cannot be picked.</td></tr></tbody></table>
+<p>The list and its advice come from Universal Android Debloater Next Generation, checked against your phone. Your home screen, keyboard, phone and SMS apps, device admins and anything another app needs are marked Keep.</p><div class="shots"><figure><img src="img/shot-4.webp" width="270" height="570" alt="An Expert app and what stops working"><figcaption>An Expert app and what stops working</figcaption></figure><figure><img src="img/shot-5.webp" width="270" height="570" alt="A Keep app, which cannot be picked"><figcaption>A Keep app, which cannot be picked</figcaption></figure></div>
+</section>
+<section class="card" id="remove" aria-labelledby="remove-h"><h2 id="remove-h">Removing, turning off, resetting</h2>
+<p>On an app page, under <b>How to remove</b>, there are three choices:</p>
+<ul class="dots"><li><b>Turn off</b>: keeps its data. The app does not run.</li><li><b>Remove for me</b>: recommended. The system copy stays on the phone, so Restore always works.</li><li><b>Reset</b>: drops the updates and goes back to the factory version.</li></ul>
+<p>Before a change, the review sheet lists the apps and their labels. It says that a restore point is saved first. <b>Also clear their data</b> makes apps come back fresh, as on a new phone. For Careful and Expert apps you tick <b>I read what stops working</b>.</p>
+<p>While it works you see each app tick through <b>Waiting</b>, then <b>Removed, checked</b>. Each app is checked after Android answers, so a change that did not happen is never shown as done. If Android says no, the page says <b>Android said no</b> and shows what was done instead, usually <b>Turned off instead, which Android allows. It no longer runs.</b> You can stop after the current app.</p>
+<div class="shots"><figure><img src="img/shot-6.webp" width="270" height="570" alt="Review before removing"><figcaption>Review before removing</figcaption></figure><figure><img src="img/shot-7.webp" width="270" height="570" alt="Done, with Undo all"><figcaption>Done, with Undo all</figcaption></figure></div>
+</section>
+<section class="card" id="restore" aria-labelledby="restore-h"><h2 id="restore-h">Restoring</h2>
+<p>Removing keeps the system copy, so restoring is one tap.</p><ul class="dots"><li>On the <b>Done</b> page, <b>Undo all</b> brings back what you just did.</li><li>In <b>Apps</b>, Show <b>Removed</b> lists every app you removed, each with <b>Restore</b>, and <b>Restore all</b> at the bottom.</li><li>On an app page, <b>Restore</b> or <b>Turn on</b>.</li><li>In <b>Settings, Restore points and lists</b>, tap a restore point and <b>Restore this point</b>. Bloat Ban compares it with the phone and says what comes back. It never removes anything.</li></ul>
+<h3>Restore points</h3>
+<p>A restore point is a note of which system apps were installed and turned on at that moment. One is saved before your first change and before every removal. <b>Save one now</b> makes another. The first one and the ones you save yourself also get a copy in Downloads, so a fresh install of Bloat Ban can read them back.</p>
+<p class="note warn"><b>Be honest about the limits.</b> Restoring a point needs Bloat Ban and a connection. If Bloat Ban is gone and you cannot connect, a factory reset brings every removed app back, but it erases your own data too, so it is the last step.</p>
+</section>
+<section class="card" id="bans" aria-labelledby="bans-h"><h2 id="bans-h">Bans</h2>
+<p>Every app you remove or turn off is banned. The <b>Bans</b> tab shows how many apps are banned, what came back this month, and <b>What happened</b>.</p>
+<ul class="dots"><li>When a system update or another app brings an app back, Bloat Ban tells you who installed it and when, and you can <b>Keep</b> it or <b>Remove</b> it.</li><li>Bloat Ban checks when you open the screen, about every six hours in the background, after a restart and after an update of Bloat Ban.</li><li><b>Ban rules</b>: <b>Tell me about apps I did not install</b> is free. <b>Remove them by itself</b> and <b>Re-apply after a system update</b> are <span class="pro">Pro</span> and need a connection.</li></ul>
+<p>Whenever Bloat Ban acts by itself it saves a restore point first, and <b>Undo what was done by itself</b> brings the apps back and lifts the bans. If it could not connect, it changes nothing and says so.</p>
+<div class="shots"><figure><img src="img/shot-9.webp" width="270" height="570" alt="A ban alert: an app came back"><figcaption>A ban alert: an app came back</figcaption></figure></div>
+</section>
+<section class="card" id="settings" aria-labelledby="settings-h"><h2 id="settings-h">Settings</h2>
+<table><thead><tr><th>Row</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Look</td><td>Follow the phone, Light, Dark or Black.</td></tr>
+<tr><td>Language</td><td>Bloat Ban speaks the phone's language or the one you pick. More languages come later.</td></tr>
+<tr><td>Connection</td><td>How Bloat Ban connects, and the After a restart card.</td></tr>
+<tr><td>Bans</td><td>Opens the Bans tab.</td></tr>
+<tr><td>Restore points and lists</td><td>Restore points, <b>Save one now</b>, and <b>Export your list</b> and <b>Import a list</b> (<span class="pro">Pro</span>). Bloat Ban can refresh its app list once a day; you choose the network or turn it off in Settings.</td></tr>
+<tr><td>Users and work profile</td><td>Reads the users on the phone. <span class="pro">Pro</span> lets you remove an app from every user, each with its own restore point.</td></tr>
+<tr><td>Background report</td><td><span class="pro">Pro</span>. Counts what preinstalled apps did without being opened (starting a background service or posting a notification), for the last 24 hours and 7 days, and before and after your removal. It needs usage access. It counts what happened and says nothing about battery or speed.</td></tr>
+<tr><td>Notifications</td><td>Opens Android's notification settings for Bloat Ban: ban alerts and the pairing code box.</td></tr>
+<tr><td>Widgets and tiles</td><td>A Bans widget (small or large) and a Quick Settings tile. Tap a preview and your launcher asks where to put it.</td></tr>
+<tr><td>Bloat Ban Pro</td><td>What Pro adds, and <b>Restore purchase</b>.</td></tr>
+<tr><td>Privacy</td><td>No account, no ads, no tracking. The permissions and why each is there.</td></tr>
+<tr><td>Help</td><td><b>User guide</b>, <b>Report a bug or ask for a feature</b>, and <b>Safe mode and Restore all</b>.</td></tr>
+<tr><td>About Bloat Ban</td><td>Version, app list sources and credits.</td></tr></tbody></table>
+</section>
+<section class="card" id="pro" aria-labelledby="pro-h"><h2 id="pro-h">Pro</h2>
+<p>Pro is paid once through Google Play, with no subscription. The price on the Pro page is the one Google Play shows. If Google Play cannot be reached, the page shows the usual price and says so.</p><ul class="dots"><li>Bans on autopilot</li><li>Re-apply after updates</li><li>Remove Google apps preset: Gentle, Balanced or Full, with Play services kept or not</li><li>Phone maker presets: Samsung, Xiaomi, OnePlus, Oppo, Realme, Motorola, Pixel</li><li>Export and import lists: set up your next phone in one tap</li><li>Work profile and other users</li><li>Background report</li></ul>
+<p>Free forever: the scan, every label and check, remove, turn off and restore any number of apps at once, restore points and ban alerts. On a new phone, tap <b>Restore purchase</b> on the Pro page.</p><div class="shots"><figure><img src="img/shot-10.webp" width="270" height="570" alt="The Pro page"><figcaption>The Pro page</figcaption></figure></div>
+</section>
+<section class="card" id="safety" aria-labelledby="safety-h"><h2 id="safety-h">Safety</h2>
+<ul class="dots"><li>Removing system apps can stop features from working. Read the label and the checks first.</li><li>A restore point is saved before every change.</li><li>If the phone will not start, hold the power key, press and hold Power off to start in safe mode, connect again and press <b>Restore all</b>. Removed apps also come back with a factory reset.</li><li>No account, no ads, no tracking, and no crash reports. Your choices, the ban list and restore points are files on this phone.</li><li>Bloat Ban makes no battery or speed promises.</li></ul>
+</section>
+
+</main>
+<footer>
+  <ul>
+    <li><a href="https://play.google.com/store/apps/details?id=com.zanoshky.bloatban">Google Play</a></li>
+    <li><a href="https://bloatban.zanoski.com">bloatban.zanoski.com</a></li>
+    <li><a href="https://github.com/Zanoshky/bloat-ban-app/issues">Issues</a></li>
+    <li><a href="https://github.com/Zanoshky/bloat-ban-app/blob/main/LICENSE">License</a></li>
+    <li><a href="mailto:support@zanoski.com">support@zanoski.com</a></li>
+  </ul>
+  <p>Guide text and images are shared under CC BY 4.0. The Bloat Ban app itself is proprietary. Made by Marko Zanoski. Bloat Ban is not affiliated with Google, Samsung or any phone maker.</p>
+</footer>
+</div>
+</body>
+</html>

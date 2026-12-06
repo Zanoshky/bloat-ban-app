@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fixes · Bloat Ban user guide</title>
+<meta name="description" content="When something goes wrong in Bloat Ban: not connected, pairing code not accepted, after a restart, Android said no, an app came back, Pro not showing, refunds.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Fixes · Bloat Ban user guide">
+<meta property="og:description" content="When something goes wrong in Bloat Ban: not connected, pairing code not accepted, after a restart, Android said no, an app came back, Pro not showing, refunds.">
+<meta property="og:image" content="img/shot-3.webp">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="index.html"><img src="img/icon-192.png" alt="" width="32" height="32"><span>Bloat Ban</span></a>
+  <nav aria-label="Guide pages"><ul><li><a href="index.html">home</a></li><li><a href="guide.html">guide</a></li><li><a href="cookbook.html">cookbook</a></li><li><a href="runbook.html" aria-current="page">fixes</a></li><li><a href="faq.html">faq</a></li><li><a href="report.html">report a bug</a></li></ul></nav>
+</header>
+<div class="wrap">
+<main id="main">
+<div class="eyebrow">fixes</div>
+<h1>Fixes</h1>
+<div class="underline" aria-hidden="true"></div>
+<p class="lede">When something goes wrong: the symptom, why it happens, and what to tap.</p>
+<nav class="toc" aria-label="On this page"><ul><li><a href="#f-notconn">Not connected</a></li><li><a href="#f-code">The pairing code is not accepted</a></li><li><a href="#f-nonotice">The pairing notification does not appear</a></li><li><a href="#f-restart">Not connected after a restart</a></li><li><a href="#f-dev">Developer options will not open</a></li><li><a href="#f-no">Android said no</a></li><li><a href="#f-came">An app came back</a></li><li><a href="#f-stopped">Something stopped working after a removal</a></li><li><a href="#f-xiaomi">Xiaomi, Samsung and others</a></li><li><a href="#f-start">The phone will not start</a></li><li><a href="#f-restorepoint">A restore point will not restore</a></li><li><a href="#f-usage">Never opened says it needs usage access</a></li><li><a href="#f-pro">My Pro purchase is not showing</a></li><li><a href="#f-refund">Refunds</a></li><li><a href="#f-widget">The widget is not in my launcher</a></li><li><a href="#f-import">An imported list is refused</a></li></ul></nav>
+<section class="card" id="f-notconn" aria-labelledby="f-notconn-h"><h2 id="f-notconn-h">Not connected</h2>
+<p><b>Why:</b> Bloat Ban needs a live connection to remove or restore apps. The connection ends when the phone restarts, when wireless debugging is switched off, or when you leave the Wi-Fi network.</p><p><b>What to do:</b></p><ol class="steps"><li>Open <b>Settings, Connection</b> and read the status. <b>Needs pairing or wireless debugging switched on</b> means one of those.</li><li>Turn <b>Wireless debugging</b> on in Developer options on a Wi-Fi network, then tap <b>Check again</b> in Bloat Ban.</li><li>If it does not connect, pair again with <b>Pair on this phone</b>.</li><li>On Android 10 run <code>adb tcpip 5555</code> from a computer again.</li></ol>
+</section>
+
+<section class="card" id="f-code" aria-labelledby="f-code-h"><h2 id="f-code-h">The pairing code is not accepted</h2>
+<p><b>Why:</b> Bloat Ban says <b>The pairing code is wrong</b>, <b>Could not reach the pairing port</b> or <b>Pairing failed</b>. The six digits change each time you open Pair with code, and the pairing port only listens while that dialog is open.</p><p><b>What to do:</b></p><ol class="steps"><li>In Wireless debugging tap <b>Pair with code</b> and <b>keep that dialog open</b>.</li><li>Type the 6 digits into the <b>Bloat Ban notification</b>, not into a box on a page. You do not need to switch apps.</li><li>If the code is wrong, close the dialog, open <b>Pair with code</b> again and use the new code.</li><li>Check that Wi-Fi is on, and that notifications are allowed for Bloat Ban. Without them the code box cannot show.</li><li>Still stuck? Switch Wireless debugging off and on, then start again.</li></ol>
+</section>
+
+<section class="card" id="f-nonotice" aria-labelledby="f-nonotice-h"><h2 id="f-nonotice-h">The pairing notification does not appear</h2>
+<p><b>Why:</b> The code box and ban alerts live in notifications, so they need permission.</p><p><b>What to do:</b></p><ol class="steps"><li>Allow notifications when Bloat Ban asks.</li><li>Or open <b>Settings, Notifications</b> and allow them in Android.</li><li>Open <b>Pair with code</b> again.</li></ol>
+</section>
+
+<section class="card" id="f-restart" aria-labelledby="f-restart-h"><h2 id="f-restart-h">Not connected after a restart</h2>
+<p><b>Why:</b> Android switches wireless debugging off when the phone restarts. Android 10 forgets the tcpip setting.</p><p><b>What to do:</b></p><ol class="steps"><li>Android 11 and newer: switch Wireless debugging on again. You will not need to pair again.</li><li>To skip this next time, connect once, then open <b>Settings, Connection, After a restart</b> and switch on <b>Turn wireless debugging back on</b>.</li><li>If Android asks <b>Allow wireless debugging on this network</b>, tick <b>Always allow</b>.</li><li>Android 10: run <code>adb tcpip 5555</code> from a computer again.</li></ol>
+</section>
+
+<section class="card" id="f-dev" aria-labelledby="f-dev-h"><h2 id="f-dev-h">Developer options will not open</h2>
+<p><b>Why:</b> With Developer options off, the shortcut opens nothing, so Bloat Ban opens About phone instead.</p><p><b>What to do:</b></p><ol class="steps"><li>Tap <b>Build number</b> 7 times in About phone.</li><li>Go back to Bloat Ban and tap <b>Check again</b>.</li></ol>
+</section>
+
+<section class="card" id="f-no" aria-labelledby="f-no-h"><h2 id="f-no-h">Android said no</h2>
+<p><b>Why:</b> Some apps are protected. Android refuses to remove them, even to Bloat Ban. The Done page lists them under <b>Android said no</b>.</p><p><b>What to do:</b></p><ol class="steps"><li>Read the line under the app. It says what was done instead, usually <b>Turned off instead, which Android allows. It no longer runs.</b></li><li>That is fine. The app does not run, and it keeps its data.</li><li>To undo it, tap <b>Undo</b> on the Done page or <b>Turn on</b> on the app page.</li></ol>
+</section>
+
+<section class="card" id="f-came" aria-labelledby="f-came-h"><h2 id="f-came-h">An app came back</h2>
+<p><b>Why:</b> A system update can restore apps, and another app or your phone maker can install one again. This is what Bans is for.</p><p><b>What to do:</b></p><ol class="steps"><li>Open <b>Bans</b> and read <b>What happened</b>. It says who installed the app and when.</li><li>Tap <b>Remove</b> to take it away again.</li><li>With <span class="pro">Pro</span> switch on <b>Remove them by itself</b> and <b>Re-apply after a system update</b>, and Bloat Ban removes them for you.</li><li>Without a connection Bloat Ban changes nothing and says so. Reconnect, then open Bans.</li></ol>
+</section>
+
+<section class="card" id="f-stopped" aria-labelledby="f-stopped-h"><h2 id="f-stopped-h">Something stopped working after a removal</h2>
+<p><b>Why:</b> The app you removed was needed by something you use. The label and What stops working try to warn you, but phones differ.</p><p><b>What to do:</b></p><ol class="steps"><li>Open <b>Apps</b>, <b>Show, Removed</b> and tap <b>Restore</b> beside the app you think caused it.</li><li>If you are not sure which, open <b>Settings, Restore points and lists</b>, tap the restore point from before and <b>Restore this point</b>.</li><li>Report it, so the list can be fixed. Tell us the phone and the app.</li></ol>
+</section>
+
+<section class="card" id="f-xiaomi" aria-labelledby="f-xiaomi-h"><h2 id="f-xiaomi-h">Xiaomi, Samsung and others</h2>
+<p><b>Why:</b> Samsung, Xiaomi and OnePlus each hide the wireless debugging switch somewhere else. On a Xiaomi 11T with MIUI 15, removing the screenshot app (<code>com.miui.screenshot</code>) stopped screenshots, and some Control Center toggles went missing after a system plugin was removed.</p><p><b>What to do:</b></p><ol class="steps"><li>For the switch, follow the steps for your phone maker on <a href="https://shizuku.zanoski.com">shizuku.zanoski.com</a>. The Connection page links to the same steps.</li><li>If screenshots or toggles stop on a Xiaomi phone, restore the app from <b>Apps, Removed</b>. Treat every phone maker app that does something you use as Careful, whatever its label.</li></ol>
+</section>
+
+<section class="card" id="f-start" aria-labelledby="f-start-h"><h2 id="f-start-h">The phone will not start</h2>
+<p><b>Why:</b> A needed app was removed.</p><p><b>What to do:</b></p><ol class="steps"><li>Start in safe mode: hold the power key, press and hold <b>Power off</b>.</li><li>Connect Bloat Ban again and press <b>Restore all</b>.</li><li>If you cannot connect, a factory reset brings every removed app back, but it erases your own data too. It is the last step.</li></ol>
+</section>
+
+<section class="card" id="f-restorepoint" aria-labelledby="f-restorepoint-h"><h2 id="f-restorepoint-h">A restore point will not restore</h2>
+<p><b>Why:</b> Restoring needs Bloat Ban and a connection, so it fails when either is missing. The point is only a list of apps.</p><p><b>What to do:</b></p><ol class="steps"><li>Connect Bloat Ban, then try <b>Restore this point</b> again.</li><li>After a fresh install, Bloat Ban can read the copies in Downloads, as long as the files are still there.</li><li>If you cannot connect at all, a factory reset restores every app.</li></ol>
+</section>
+
+<section class="card" id="f-usage" aria-labelledby="f-usage-h"><h2 id="f-usage-h">Never opened says it needs usage access</h2>
+<p><b>Why:</b> To know which apps you never open, Bloat Ban reads the phone usage history.</p><p><b>What to do:</b></p><ol class="steps"><li>Connect first. Then open <b>Settings, Background report</b> and tap <b>Allow usage access</b>.</li><li>Or open <b>Open usage access settings</b> and allow Bloat Ban.</li></ol>
+</section>
+
+<section class="card" id="f-pro" aria-labelledby="f-pro-h"><h2 id="f-pro-h">My Pro purchase is not showing</h2>
+<p><b>Why:</b> Pro is checked with Google Play. A payment may be pending, or the phone has a different Google account from the one that paid.</p><p><b>What to do:</b></p><ol class="steps"><li>Open <b>Settings, Bloat Ban Pro</b> and tap <b>Restore purchase</b>.</li><li>Check the Google Play account on the phone is the one that bought Pro. <b>No Pro found on this Google account</b> means it is another account.</li><li><b>Payment pending in Google Play</b>: Pro turns on by itself when the payment clears.</li><li><b>Google Play billing is not available</b>: Google Play must be on the phone and signed in with an account from a country where Play sells apps. Check your connection and try again.</li><li>Still missing? Write to <a href="mailto:support@zanoski.com">support@zanoski.com</a> with your Google Play order number.</li></ol>
+</section>
+
+<section class="card" id="f-refund" aria-labelledby="f-refund-h"><h2 id="f-refund-h">Refunds</h2>
+<p><b>Why:</b> Payments are handled by Google Play, not by Bloat Ban.</p><p><b>What to do:</b></p><ol class="steps"><li>Find the Bloat Ban order in your Google Play order history and request a refund there.</li><li>Google Play handles refunds and decides within its own refund window. If you need help, write to <a href="mailto:support@zanoski.com">support@zanoski.com</a> with your order number.</li></ol>
+</section>
+
+<section class="card" id="f-widget" aria-labelledby="f-widget-h"><h2 id="f-widget-h">The widget is not in my launcher</h2>
+<p><b>Why:</b> Some launchers do not list a new app's widgets in their picker.</p><p><b>What to do:</b></p><ol class="steps"><li>Use the previews in <b>Settings, Widgets and tiles</b>, which ask the launcher to place them.</li><li>Or touch and hold an empty spot on the home screen, tap <b>Widgets</b>, then <b>Bloat Ban</b>.</li></ol>
+</section>
+
+<section class="card" id="f-import" aria-labelledby="f-import-h"><h2 id="f-import-h">An imported list is refused</h2>
+<p><b>Why:</b> The file must be a Bloat Ban list. Names that are not an app on this phone are skipped.</p><p><b>What to do:</b></p><ol class="steps"><li>Export the list from Bloat Ban on the other phone with <b>Export your list</b>.</li><li>Import it with <b>Import a list</b>. Skipped names are not an app on this phone, not a valid name, or apps Bloat Ban never touches.</li><li>If it says Bloat Ban is still reading the phone, wait a moment and try again.</li></ol>
+</section>
+<section class="card" id="f-more" aria-labelledby="f-more-h"><h2 id="f-more-h">Still stuck?</h2>
+<p>Read the <a href="faq.html">FAQ</a>, then <a href="report.html">report it</a> on GitHub, or write to <a href="mailto:support@zanoski.com">support@zanoski.com</a>.</p>
+</section>
+
+</main>
+<footer>
+  <ul>
+    <li><a href="https://play.google.com/store/apps/details?id=com.zanoshky.bloatban">Google Play</a></li>
+    <li><a href="https://bloatban.zanoski.com">bloatban.zanoski.com</a></li>
+    <li><a href="https://github.com/Zanoshky/bloat-ban-app/issues">Issues</a></li>
+    <li><a href="https://github.com/Zanoshky/bloat-ban-app/blob/main/LICENSE">License</a></li>
+    <li><a href="mailto:support@zanoski.com">support@zanoski.com</a></li>
+  </ul>
+  <p>Guide text and images are shared under CC BY 4.0. The Bloat Ban app itself is proprietary. Made by Marko Zanoski. Bloat Ban is not affiliated with Google, Samsung or any phone maker.</p>
+</footer>
+</div>
+</body>
+</html>

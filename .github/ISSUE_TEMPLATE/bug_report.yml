@@ -1,0 +1,111 @@
+name: Bug report
+description: Something in Bloat Ban does not work, looks wrong or crashes.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. One problem per report, please.
+        Before you attach a screenshot, crop or cover anything private. Issues here are public.
+        If you would rather not use GitHub, write to support@zanoski.com.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: "In Bloat Ban: Settings, About Bloat Ban. The version is on that row."
+      placeholder: "1.4"
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone model
+      description: Android settings, About phone.
+      placeholder: Pixel 8
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      description: Android settings, About phone, Android version.
+      placeholder: "15"
+    validations:
+      required: true
+  - type: dropdown
+    id: connect
+    attributes:
+      label: How Bloat Ban is connected
+      options:
+        - Pair on this phone (wireless debugging)
+        - Connect on this phone (Android 10, adb tcpip 5555)
+        - Shizuku
+        - Root
+        - Not connected
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: "Which screen?"
+      options:
+        - Scan
+        - Apps, the list and its filters (Show, Label, From)
+        - An app page
+        - Review and remove flow
+        - Done page
+        - Bans
+        - Settings
+        - Connection or pairing
+        - Restore points and lists
+        - Users and work profile
+        - Background report
+        - Notifications or ban alerts
+        - Widgets and tiles
+        - Bloat Ban Pro
+        - Help
+        - First run
+        - Home screen widget or Quick Settings tile
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you did, one step per line.
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Include the app name or package if it is about one app.
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshot or screen recording
+      description: Drag the file in here.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I searched the open issues and this is not there yet.
+          required: true
+        - label: My screenshots show nothing private.
+          required: true

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cookbook · Bloat Ban user guide</title>
+<meta name="description" content="Short recipes for Bloat Ban, a few taps each: connect, remove, restore, bans, presets, lists, widgets and Pro.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Cookbook · Bloat Ban user guide">
+<meta property="og:description" content="Short recipes for Bloat Ban, a few taps each: connect, remove, restore, bans, presets, lists, widgets and Pro.">
+<meta property="og:image" content="img/shot-3.webp">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="index.html"><img src="img/icon-192.png" alt="" width="32" height="32"><span>Bloat Ban</span></a>
+  <nav aria-label="Guide pages"><ul><li><a href="index.html">home</a></li><li><a href="guide.html">guide</a></li><li><a href="cookbook.html" aria-current="page">cookbook</a></li><li><a href="runbook.html">fixes</a></li><li><a href="faq.html">faq</a></li><li><a href="report.html">report a bug</a></li></ul></nav>
+</header>
+<div class="wrap">
+<main id="main">
+<div class="eyebrow">cookbook</div>
+<h1>Cookbook</h1>
+<div class="underline" aria-hidden="true"></div>
+<p class="lede">Short recipes, a few taps each. Every path uses the names on your screen.</p>
+<nav class="toc" aria-label="On this page"><ul><li><a href="#r-connect">Connect on Android 11 or newer</a></li><li><a href="#r-a10">Connect on Android 10</a></li><li><a href="#r-shizuku">Connect with Shizuku or root</a></li><li><a href="#r-stay">Stay connected after a restart</a></li><li><a href="#r-safe">Remove every safe app</a></li><li><a href="#r-one">Remove or turn off one app</a></li><li><a href="#r-filter">Find apps with the filters</a></li><li><a href="#r-expert">Remove an Expert app</a></li><li><a href="#r-many">Remove many apps at once</a></li><li><a href="#r-back">Bring an app back</a></li><li><a href="#r-point">Save a restore point and use it</a></li><li><a href="#r-bans">See what came back</a></li><li><a href="#r-auto">Remove banned apps by itself</a></li><li><a href="#r-preset">Use a preset</a></li><li><a href="#r-export">Move your list to a new phone</a></li><li><a href="#r-users">Work profile and other users</a></li><li><a href="#r-report">Read the background report</a></li><li><a href="#r-alerts">Turn ban alerts on or off</a></li><li><a href="#r-widget">Add the widget or the tile</a></li><li><a href="#r-look">Change the look or the language</a></li><li><a href="#r-pro">Buy Pro or restore it</a></li><li><a href="#r-help">Report a bug or ask for a feature</a></li><li><a href="#r-safemode">The phone will not start</a></li></ul></nav>
+<section class="card" id="r-connect" aria-labelledby="r-connect-h"><h2 id="r-connect-h">Connect on Android 11 or newer</h2>
+<p>Pair Bloat Ban with wireless debugging once.</p><ol class="steps"><li>Open Settings on the phone, About phone, tap <b>Build number</b> 7 times.</li><li>Join a Wi-Fi network.</li><li>In Bloat Ban open <b>Settings, Connection, Pair on this phone</b>. (You can also tap the <b>Not connected</b> row on Scan to connect.)</li><li>Tap <b>Open Wireless debugging</b>, switch it on, then tap <b>Pair with code</b>.</li><li>Type the 6 digits into the Bloat Ban notification. Keep the Pair with code dialog open.</li><li>When the notification says <b>Paired</b>, press <b>Connect</b> in Bloat Ban. Step 4 says <b>Connected</b>.</li></ol>
+</section>
+
+<section class="card" id="r-a10" aria-labelledby="r-a10-h"><h2 id="r-a10-h">Connect on Android 10</h2>
+<p>Android 10 has no wireless debugging, so a computer starts the connection once after each restart.</p><ol class="steps"><li>Settings, About phone, tap <b>Build number</b> 7 times. Then turn on <b>USB debugging</b> in Developer options.</li><li>Plug the phone into a computer and run <code>adb tcpip 5555</code>.</li><li>In Bloat Ban open <b>Settings, Connection, Connect on this phone</b>.</li><li>Android asks to allow USB debugging for Bloat Ban. Tick <b>Always allow from this computer</b> and tap <b>Allow</b>.</li></ol>
+</section>
+
+<section class="card" id="r-shizuku" aria-labelledby="r-shizuku-h"><h2 id="r-shizuku-h">Connect with Shizuku or root</h2>
+<p>For people who already run Shizuku or have a rooted phone.</p><ol class="steps"><li>Open <b>Settings, Connection</b>.</li><li>Under <b>How to connect</b> pick <b>Shizuku</b> (running and allowed) or <b>Root</b> (found and allowed).</li><li>Allow the request that Shizuku or your root app shows.</li></ol>
+</section>
+
+<section class="card" id="r-stay" aria-labelledby="r-stay-h"><h2 id="r-stay-h">Stay connected after a restart</h2>
+<p>Let Bloat Ban switch wireless debugging back on when you are on Wi-Fi.</p><ol class="steps"><li>Connect first. The permission is given through the connection.</li><li>Open <b>Settings, Connection</b>, find <b>After a restart</b> and switch on <b>Turn wireless debugging back on</b>.</li><li>Optional: switch on <b>Turn it off again when done</b>.</li><li>If Android asks <b>Allow wireless debugging on this network</b>, tick <b>Always allow</b>.</li></ol>
+</section>
+
+<section class="card" id="r-safe" aria-labelledby="r-safe-h"><h2 id="r-safe-h">Remove every safe app</h2>
+<p>The quick way, after you read the list.</p><ol class="steps"><li>Open <b>Scan</b> and tap <b>Scan again</b> if the phone changed.</li><li>Tap <b>Review safe apps</b> (or the one tap preset <b>Safe only</b>).</li><li>Read the list. Untick anything you want to keep.</li><li>Tap <b>Remove</b> on the review sheet. A restore point is saved first.</li><li>On the Done page check the result. Tap <b>Undo all</b> if you change your mind.</li></ol>
+</section>
+
+<section class="card" id="r-one" aria-labelledby="r-one-h"><h2 id="r-one-h">Remove or turn off one app</h2>
+<p>See what it does first.</p><ol class="steps"><li>Open <b>Apps</b> and tap the app.</li><li>Read <b>What it does</b>, <b>What stops working</b> and <b>Checked on your phone</b>.</li><li>Under <b>How to remove</b> pick <b>Turn off</b>, <b>Remove for me</b> or <b>Reset</b>.</li><li>Tap the key, for example <b>Remove Facebook Services</b>, and confirm on the review sheet.</li></ol>
+</section>
+
+<section class="card" id="r-filter" aria-labelledby="r-filter-h"><h2 id="r-filter-h">Find apps with the filters</h2>
+<p>Narrow the Apps list to what you care about.</p><ol class="steps"><li>Open <b>Apps</b>.</li><li>Tap <b>Show</b> to pick Preinstalled, Removed or Turned off.</li><li>Tap <b>Label</b> to pick Safe, Careful, Expert or Keep.</li><li>Tap <b>From</b> to pick who put the apps there, then <b>More filters</b> for Never opened or Starts at boot.</li><li>Tap the search icon to search names, packages and what apps do.</li></ol>
+</section>
+
+<section class="card" id="r-expert" aria-labelledby="r-expert-h"><h2 id="r-expert-h">Remove an Expert app</h2>
+<p>Expert apps need a word typed, so no one does it by accident.</p><ol class="steps"><li>Open the app from <b>Apps</b>, Label, <b>Expert</b>.</li><li>Read what stops working.</li><li>Type <code>REMOVE</code> in the <b>Type REMOVE</b> box to unlock the keys.</li><li>Tap the key, tick <b>I read what stops working</b> on the review sheet, then tap <b>Remove</b>.</li></ol>
+</section>
+
+<section class="card" id="r-many" aria-labelledby="r-many-h"><h2 id="r-many-h">Remove many apps at once</h2>
+<p>Tick them, then act once.</p><ol class="steps"><li>Open <b>Apps</b> and tick the apps (or use the filters first).</li><li>The bar at the bottom says how many are selected and how much space they free. Tap <b>Turn off</b> or <b>Remove</b>.</li><li>Review, then confirm. Tap <b>Stop after this app</b> while it works if you want to stop.</li></ol>
+</section>
+
+<section class="card" id="r-back" aria-labelledby="r-back-h"><h2 id="r-back-h">Bring an app back</h2>
+<p>Removed apps wait one tap from coming back.</p><ol class="steps"><li>Open <b>Apps</b>, tap <b>Show</b> and pick <b>Removed</b> (or the <b>Removed</b> tab).</li><li>Tap <b>Restore</b> beside the app, or <b>Restore all</b> at the bottom.</li><li>For an app you turned off, pick <b>Turned off</b> and tap <b>Turn on</b>.</li><li>Restoring also lifts the ban for that app.</li></ol>
+</section>
+
+<section class="card" id="r-point" aria-labelledby="r-point-h"><h2 id="r-point-h">Save a restore point and use it</h2>
+<p>Bloat Ban saves one before every change. You can save one yourself.</p><ol class="steps"><li>Open <b>Settings, Restore points and lists</b>.</li><li>Tap <b>Save one now</b>. It says <b>Saved as</b> and that a copy is in Downloads.</li><li>Later, tap the restore point and read what restoring would do.</li><li>Tap <b>Restore this point</b>. Connect first. Nothing is removed.</li></ol>
+</section>
+
+<section class="card" id="r-bans" aria-labelledby="r-bans-h"><h2 id="r-bans-h">See what came back</h2>
+<p>Find out whether an app returned.</p><ol class="steps"><li>Open <b>Bans</b>.</li><li>Read <b>On watch</b> and <b>What happened</b>.</li><li>For an app that came back, tap <b>Remove</b> to ban it again or <b>Keep</b> to leave it.</li></ol>
+</section>
+
+<section class="card" id="r-auto" aria-labelledby="r-auto-h"><h2 id="r-auto-h">Remove banned apps by itself</h2>
+<p>Needs Pro and a connection.</p><ol class="steps"><li>Open <b>Bans</b>, <b>Ban rules</b>.</li><li>Switch on <b>Remove them by itself</b> and <b>Re-apply after a system update</b>. Without Pro a tap opens the Pro page.</li><li>Keep the connection ready. After a restart, switch on <b>Turn wireless debugging back on</b> in Settings, Connection.</li></ol>
+</section>
+
+<section class="card" id="r-preset" aria-labelledby="r-preset-h"><h2 id="r-preset-h">Use a preset</h2>
+<p>One tap, then a review.</p><ol class="steps"><li>Open <b>Scan</b>, <b>One tap presets</b>.</li><li>Tap <b>Safe only</b>, <b>Balanced</b> or <b>Carrier apps</b> (free).</li><li>With Pro, tap <b>Remove Google apps</b> or your phone maker's clean row and pick Gentle, Balanced or Full.</li><li>Nothing is removed before you review the list.</li></ol>
+</section>
+
+<section class="card" id="r-export" aria-labelledby="r-export-h"><h2 id="r-export-h">Move your list to a new phone</h2>
+<p>Pro.</p><ol class="steps"><li>On the old phone open <b>Settings, Restore points and lists</b> and tap <b>Export your list</b>.</li><li>Save the file and send it to the new phone.</li><li>On the new phone connect, then tap <b>Import a list</b> and pick the file.</li><li>Review the apps. Nothing changes until you do.</li></ol>
+</section>
+
+<section class="card" id="r-users" aria-labelledby="r-users-h"><h2 id="r-users-h">Work profile and other users</h2>
+<p>Pro lets you act on every user.</p><ol class="steps"><li>Connect, then open <b>Settings, Users and work profile</b>.</li><li>See each user and how many banned apps it has.</li><li>With Pro, switch on <b>Remove from every user</b>. Then the review sheet shows <b>Also in other users</b>.</li></ol>
+</section>
+
+<section class="card" id="r-report" aria-labelledby="r-report-h"><h2 id="r-report-h">Read the background report</h2>
+<p>Pro. See which preinstalled apps ran without being opened.</p><ol class="steps"><li>Open <b>Settings, Background report</b>.</li><li>Tap <b>Allow usage access</b> once. If the phone does not allow it, tap <b>Open usage access settings</b>.</li><li>Read <b>Last 24 hours</b> and <b>Last 7 days</b>, and <b>Before and after your removal</b>.</li></ol>
+</section>
+
+<section class="card" id="r-alerts" aria-labelledby="r-alerts-h"><h2 id="r-alerts-h">Turn ban alerts on or off</h2>
+<p>Bloat Ban shows them as notifications.</p><ol class="steps"><li>Open <b>Settings, Notifications</b>. It opens Android's notification settings for Bloat Ban.</li><li>Switch notifications on or off, or the channel <b>Banned apps that came back</b>.</li></ol>
+</section>
+
+<section class="card" id="r-widget" aria-labelledby="r-widget-h"><h2 id="r-widget-h">Add the widget or the tile</h2>
+<p>See your bans without opening the app.</p><ol class="steps"><li>Open <b>Settings, Widgets and tiles</b>.</li><li>Tap a <b>Small</b> or <b>Large</b> preview. Your launcher asks where to put it. If it will not, touch and hold an empty spot on the home screen, tap <b>Widgets</b>, then <b>Bloat Ban</b>.</li><li>For the tile, tap <b>Add the tile</b>, or swipe down twice, tap the pencil and drag Bloat Ban into the panel.</li></ol>
+</section>
+
+<section class="card" id="r-look" aria-labelledby="r-look-h"><h2 id="r-look-h">Change the look or the language</h2>
+<p>The change is at once.</p><ol class="steps"><li>Open <b>Settings, Look</b> and pick Follow the phone, Light, Dark or Black.</li><li>Open <b>Settings, Language</b> and pick one, or Automatic.</li></ol>
+</section>
+
+<section class="card" id="r-pro" aria-labelledby="r-pro-h"><h2 id="r-pro-h">Buy Pro or restore it</h2>
+<p>Paid once through Google Play.</p><ol class="steps"><li>Open <b>Settings, Bloat Ban Pro</b>.</li><li>Tap <b>Get Pro</b> and finish in Google Play.</li><li>On a new phone, or if Pro does not show, tap <b>Restore purchase</b>. It asks Google Play. Use the same Google account.</li></ol>
+</section>
+
+<section class="card" id="r-help" aria-labelledby="r-help-h"><h2 id="r-help-h">Report a bug or ask for a feature</h2>
+<p>Free GitHub account, or email.</p><ol class="steps"><li>Open <b>Settings, Help, Report a bug or ask for a feature</b>.</li><li>Fill in the form. Issues are public, so cover anything private in a screenshot.</li><li>No GitHub? Write to <a href="mailto:support@zanoski.com">support@zanoski.com</a>.</li></ol>
+</section>
+
+<section class="card" id="r-safemode" aria-labelledby="r-safemode-h"><h2 id="r-safemode-h">The phone will not start</h2>
+<p>Use safe mode, then restore.</p><ol class="steps"><li>Hold the power key, then press and hold <b>Power off</b> to start in safe mode.</li><li>Connect Bloat Ban again.</li><li>Open <b>Apps</b>, <b>Removed</b> and press <b>Restore all</b>.</li><li>If that is not possible, a factory reset brings every removed app back but erases your own data too.</li></ol>
+</section>
+
+</main>
+<footer>
+  <ul>
+    <li><a href="https://play.google.com/store/apps/details?id=com.zanoshky.bloatban">Google Play</a></li>
+    <li><a href="https://bloatban.zanoski.com">bloatban.zanoski.com</a></li>
+    <li><a href="https://github.com/Zanoshky/bloat-ban-app/issues">Issues</a></li>
+    <li><a href="https://github.com/Zanoshky/bloat-ban-app/blob/main/LICENSE">License</a></li>
+    <li><a href="mailto:support@zanoski.com">support@zanoski.com</a></li>
+  </ul>
+  <p>Guide text and images are shared under CC BY 4.0. The Bloat Ban app itself is proprietary. Made by Marko Zanoski. Bloat Ban is not affiliated with Google, Samsung or any phone maker.</p>
+</footer>
+</div>
+</body>
+</html>

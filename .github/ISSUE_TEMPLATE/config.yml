@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: User guide
+    url: https://zanoshky.github.io/bloat-ban-app/
+    about: Connecting, removing apps, bans, restore points and fixes for common problems.
+  - name: bloatban.zanoski.com
+    url: https://bloatban.zanoski.com
+    about: The Bloat Ban website, with the privacy policy and contact details.
