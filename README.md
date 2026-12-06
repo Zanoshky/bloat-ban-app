@@ -4,7 +4,7 @@
 
 <h1 align="center">Bloat Ban</h1>
 
-<p align="center">Remove the apps your phone came with, with no root, and no PC on Android 11 and newer.</p>
+<p align="center">Remove the apps your phone came with, with no root, and no PC on Android 12 and newer.</p>
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.zanoshky.bloatban"><b>Google Play</b></a> ·

@@ -30,15 +30,15 @@
 <p>It has four tabs along the bottom: <b>Scan</b>, <b>Apps</b>, <b>Bans</b> and <b>Settings</b>.</p><div class="shots"><figure><img src="img/shot-3.webp" width="270" height="570" alt="The Apps tab with labels and a selection"><figcaption>The Apps tab with labels and a selection</figcaption></figure><figure><img src="img/shot-6.webp" width="270" height="570" alt="The review sheet before a removal"><figcaption>The review sheet before a removal</figcaption></figure></div>
 </section>
 <section class="card" id="need" aria-labelledby="need-h"><h2 id="need-h">Before you start</h2>
-<ul class="dots"><li>Android 10 or newer.</li><li>Developer options on. Open Settings, About phone and tap Build number 7 times. Bloat Ban shows this as step one.</li><li>For Android 11 and newer, a Wi-Fi network. Wireless debugging needs any Wi-Fi, with no internet needed.</li><li>For Android 10, a computer once after each restart, because Android 10 has no wireless debugging.</li></ul>
+<ul class="dots"><li>Android 10 or newer.</li><li>Developer options on. Open Settings, About phone and tap Build number 7 times. Bloat Ban shows this as step one.</li><li>For Android 12 and newer, a Wi-Fi network. Wireless debugging needs any Wi-Fi, with no internet needed.</li><li>For Android 10 and 11, a computer once after each restart, because Bloat Ban cannot pair by itself there.</li></ul>
 </section>
 <section class="card" id="connect" aria-labelledby="connect-h"><h2 id="connect-h">Connecting</h2>
 <p>Bloat Ban changes apps through the same tool a computer uses over a cable. It is called wireless debugging when it runs over Wi-Fi. Bloat Ban pairs with it once on this phone, so no computer is needed. It works on this phone only.</p>
 <p>The Connection page offers three ways. <b>Pair on this phone</b> is recommended. <b>Shizuku</b> is for people who already run it. <b>Root</b> is for rooted phones.</p>
-<h3>Pair on this phone, Android 11 and newer</h3>
+<h3>Pair on this phone, Android 12 and newer</h3>
 <ol class="steps"><li><b>Developer options on.</b> The step ticks itself once Android confirms it.</li><li><b>On Wi-Fi.</b> Any Wi-Fi works.</li><li><b>Type the pairing code.</b> Open Wireless debugging, tap <b>Pair with code</b>, then type the 6 digits into Bloat Ban's notification. The code goes in the notification, not in a box on the page, so you do not switch back and forth.</li><li><b>Connected.</b> Bloat Ban can now remove and restore apps.</li></ol>
 <div class="shots"><figure><img src="img/shot-2.webp" width="270" height="570" alt="The four pairing steps"><figcaption>The four pairing steps</figcaption></figure></div>
-<h3>Connect on this phone, Android 10</h3>
+<h3>Connect on this phone, Android 10 and 11</h3>
 <ol class="steps"><li>Turn on USB debugging in Developer options.</li><li>Plug the phone into a computer and run <code>adb tcpip 5555</code> once. Run it again after every restart.</li><li>Android asks once to allow USB debugging for Bloat Ban. Tick <b>Always allow from this computer</b>, then tap <b>Allow</b>. Nothing is typed in Bloat Ban.</li></ol>
 <h3>After a restart</h3>
 <p>A restart switches the connection off. On Settings, Connection, the <b>After a restart</b> card has <b>Turn wireless debugging back on</b>, which switches it on again by itself when you are on Wi-Fi, so pairing is not needed again. It uses a permission Android calls write secure settings, which you give once through the connection. <b>Turn it off again when done</b> switches it off when you leave the app, only if Bloat Ban turned it on. On a network Android has not seen before it may ask once to allow wireless debugging. Tick <b>Always allow</b> and it will not ask again there.</p>
