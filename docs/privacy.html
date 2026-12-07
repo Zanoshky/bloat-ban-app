@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Bloat Ban</title>
+<meta name="description" content="How Bloat Ban handles your data: none is collected or shared, no data is sent, and every permission is listed with its reason.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Privacy policy · Bloat Ban">
+<meta property="og:description" content="How Bloat Ban handles your data: none is collected or shared, no data is sent, and every permission is listed with its reason.">
+<meta property="og:image" content="img/shot-3.webp">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="index.html"><img src="img/icon-192.png" alt="" width="32" height="32"><span>Bloat Ban</span></a>
+  <nav aria-label="Guide pages"><ul><li><a href="index.html">home</a></li><li><a href="guide.html">guide</a></li><li><a href="cookbook.html">cookbook</a></li><li><a href="runbook.html">fixes</a></li><li><a href="faq.html">faq</a></li><li><a href="report.html">report a bug</a></li></ul></nav>
+</header>
+<div class="wrap">
+<main id="main">
+<div class="eyebrow">privacy</div>
+<h1>Privacy policy</h1>
+<div class="underline" aria-hidden="true"></div>
+<p class="lede">No data is collected or shared. No data is sent anywhere.</p>
+<p class="lede">Effective 7 December 2026</p>
+<p>Bloat Ban is an Android app made by Marko Zanoski. It removes the apps a phone came with, with no root, and with no PC on Android 12 and newer. This policy explains what the app does with your data. In short: it collects no data, shares no data, and sends nothing about you or your phone anywhere. Once a day it downloads two public lists of removable apps, and you can turn that off.</p>
+<h2>Promises</h2>
+<ul><li>No data is collected or shared.</li><li>Nothing about you or your phone is sent anywhere.</li><li>No accounts and no sign in.</li><li>No ads and no advertising identifiers.</li><li>No analytics, crash reporting or tracking libraries.</li><li>The network permission is used for the phone's own wireless debugging and for downloading two public app lists. No data is sent.</li></ul>
+<h2>What stays on your phone</h2>
+<p>Bloat Ban works with the list of apps installed on your phone, so it can label them, remove them and tell you when a banned app comes back. It reads that list when you open it and, while you have bans, in the background about every six hours. If you agree to it, it also reads when each app was last used and what ran in the background, so it can show apps you never open. That list, that history, your labels, your bans, your restore points and your settings stay in the app's own storage on the phone. None of it is sent to us or to anyone else.</p>
+<h2>Restore point files</h2>
+<p>A restore point can be saved as a file. You choose to save it, it goes to your Downloads folder on the phone, and Bloat Ban sends it nowhere. You can delete the file at any time.</p>
+<h2>Who the app talks to</h2>
+<p>Bloat Ban has no server of its own. It talks to the phone itself, through Android's wireless debugging at the phone's own address, to carry out the changes you ask for. It also downloads two public lists of preinstalled apps, once a day, to keep its list of removable apps current:</p>
+<ul><li>UAD-ng, the Universal Android Debloater Next Generation list, from github.com (raw.githubusercontent.com, Universal-Debloater-Alliance).</li><li>MuntashirAkon's android-debloat-list, from github.com (raw.githubusercontent.com, MuntashirAkon).</li></ul>
+<p>These are plain downloads of public files. Nothing about you or your phone is sent: no list of your apps, no device details, no identifier, no account. GitHub, like any web server, sees that a download was requested and from which network address, and handles that under its own privacy policy. You choose when it runs under Settings, Package list updates: off, on Wi-Fi only (the default), on Wi-Fi and mobile data but not when roaming, or on any network. Refresh now downloads them on request. A download that is damaged or too large is thrown away and the list you already have stays.</p>
+<h2>Permissions</h2>
+<p>Here is every permission Bloat Ban has, and why.</p>
+
+  <p><b>Network.</b> Used to talk to the phone's own wireless debugging at its own address, so Bloat Ban can pair and carry out your removals, and to download the two public app lists named above. No data is sent.</p>
+  <p><b>See the network state.</b> Tells Bloat Ban whether the phone is on Wi-Fi, which wireless debugging needs, and whether a list download may run on the network you chose.</p>
+  <p><b>Notifications.</b> Ban alerts, and the box where you type the pairing code. Android asks you the first time.</p>
+  <p><b>See installed apps.</b> This is the permission Android calls QUERY_ALL_PACKAGES. Bloat Ban needs it to list what your phone came with and to notice when a banned app is installed again. The list never leaves the phone.</p>
+  <p><b>Usage access.</b> The permission Android calls PACKAGE_USAGE_STATS. Only after you agree to it in Bloat Ban, the app turns on its own usage access through the connection, to show when each app was last used and what ran in the background. This history stays on the phone. You can turn it off any time in Android settings, under Special app access, Usage access.</p>
+  <p><b>Change secure settings.</b> The permission Android calls WRITE_SECURE_SETTINGS. Only when you turn on "Turn wireless debugging back on", Bloat Ban grants it to itself through the connection, so it can switch wireless debugging on again after a restart. It changes nothing else.</p>
+  <p><b>Short foreground task.</b> Keeps pairing running for a few minutes while you type the pairing code into its notification.</p>
+  <p><b>Shizuku.</b> Lets Bloat Ban ask the Shizuku app for access, if you use Shizuku instead of the built in pairing. Shizuku asks you first.</p>
+  <p><b>Run at start up.</b> So bans are checked after a restart and after a system update.</p>
+  <p><b>Google Play billing.</b> Lets Google Play take the one time payment for Pro, and asks Google Play whether Pro is bought.</p>
+<h2>Payments</h2>
+<p>Bloat Ban is free to install and use. Pro is a one time purchase through Google Play, which handles the payment under its own privacy policy. We receive no card details and no personal data from it beyond what Google Play shows every developer in aggregate sales reports.</p>
+<h2>This guide</h2>
+<p>This guide uses no cookies, no analytics and no outside fonts or scripts. It is hosted on GitHub Pages, which keeps short server logs to run and protect the service and handles them under its own privacy policy.</p>
+<h2>Children</h2>
+<p>Bloat Ban is for people 18 and over and is not directed at children. It collects no personal data from anyone, of any age.</p>
+<h2>Deleting your data</h2>
+<p>Everything Bloat Ban keeps is on your phone. Clearing the app's storage in Android settings, or uninstalling the app, removes all of it. Delete any restore point file you saved in Downloads. There is nothing on our side to delete.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+<h2>Contact</h2>
+<p>Questions about privacy: support@zanoski.com (<a href="mailto:support@zanoski.com">write an email</a>)</p>
+</main>
+<footer>
+  <ul>
+    <li><a href="https://play.google.com/store/apps/details?id=com.zanoshky.bloatban">Google Play</a></li>
+    <li><a href="changelog.html">What is new</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="terms.html">Terms</a></li>
+    <li><a href="https://github.com/Zanoshky/bloat-ban-app/issues">Issues</a></li>
+    <li><a href="https://github.com/Zanoshky/bloat-ban-app/blob/main/LICENSE">License</a></li>
+    <li><a href="mailto:support@zanoski.com">support@zanoski.com</a></li>
+  </ul>
+  <p>Guide text and images are shared under CC BY 4.0. The Bloat Ban app itself is proprietary. Made by Marko Zanoski. Bloat Ban is not affiliated with Google, Samsung or any phone maker.</p>
+</footer>
+</div>
+</body>
+</html>
