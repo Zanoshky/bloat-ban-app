@@ -23,24 +23,24 @@
 <div class="eyebrow">faq</div>
 <h1>FAQ</h1>
 <div class="underline" aria-hidden="true"></div>
-<p class="lede">Short answers. For fixes, see the <a href="runbook.html">fixes page</a>.</p>
-<details class="card" id="q0"><summary>Do I need root?</summary><p>No. Bloat Ban pairs with Android's wireless debugging on the phone itself. Shizuku and root also work if you already use them.</p></details>
-<details class="card" id="q1"><summary>Do I need a PC?</summary><p>Not on Android 12 and newer. On Android 10 and 11 you run <code>adb tcpip 5555</code> from a computer once after each restart, because Bloat Ban cannot pair by itself there.</p></details>
+<p class="lede">Short answers. For fixes, read the <a href="runbook.html">fixes page</a>.</p>
+<details class="card" id="q0"><summary>Do I need root?</summary><p>No. Bloat Ban pairs with the wireless debugging of Android on the phone. Shizuku and root also work if you already use them.</p></details>
+<details class="card" id="q1"><summary>Do I need a PC?</summary><p>Not on Android 12 and newer. On Android 10 and 11, Bloat Ban cannot pair by itself. Run <code>adb tcpip 5555</code> from a computer one time after each restart.</p></details>
 <details class="card" id="q2"><summary>Which Android versions work?</summary><p>Android 10 and newer.</p></details>
-<details class="card" id="q3"><summary>Is it safe?</summary><p>Each app has a label: Safe, Careful, Expert or Keep, checked against your own phone. Keep apps cannot be picked. A restore point is saved before every change. Still, removing system apps can stop features from working, so read the checks.</p></details>
-<details class="card" id="q4"><summary>Can I undo a removal?</summary><p>Yes. Removing keeps the system copy, so Restore brings the app back with its data. Restore points work too, and a factory reset brings everything back. Restoring a point needs Bloat Ban and a connection.</p></details>
-<details class="card" id="q5"><summary>What is a ban?</summary><p>Every app you remove is banned. Bloat Ban checks the ban list, tells you when an app comes back and who installed it, and with Pro removes it again by itself.</p></details>
-<details class="card" id="q6"><summary>What is free and what is Pro?</summary><p>Free: the scan, every label and check, remove, turn off and restore any number of apps at once, restore points, ban alerts. Pro, paid once: bans on autopilot, re-apply after updates, Google and phone maker presets, export and import, work profile and other users, background report.</p></details>
-<details class="card" id="q7"><summary>Is Pro a subscription?</summary><p>No. It is paid once through Google Play.</p></details>
-<details class="card" id="q8"><summary>Does it install any apps?</summary><p>No. The Google Play version never installs an app.</p></details>
-<details class="card" id="q9"><summary>Does it send my data anywhere?</summary><p>No account, no ads, no tracking and no crash reports. Your choices, the ban list and restore points are files on the phone. Bloat Ban can refresh its app list once a day; you choose the network or turn it off in Settings.</p></details>
-<details class="card" id="q10"><summary>Where does the app list come from?</summary><p>From Universal Android Debloater Next Generation, checked against your phone. Credits are in Settings, About Bloat Ban.</p></details>
-<details class="card" id="q11"><summary>Will it make my phone faster or save battery?</summary><p>Bloat Ban makes no such promise. The Background report counts what preinstalled apps ran without being opened, and says nothing about battery or speed.</p></details>
-<details class="card" id="q12"><summary>Why does it need wireless debugging?</summary><p>It is the tool Android gives to change apps from outside the app. Bloat Ban uses it on this phone only.</p></details>
+<details class="card" id="q3"><summary>Is it safe?</summary><p>Each app has a label: Safe, Careful, Expert or Keep. Bloat Ban checks the label against your own phone. You cannot pick Keep apps. Bloat Ban saves a restore point before every change. If you remove system apps, some features can stop. Read the checks.</p></details>
+<details class="card" id="q4"><summary>Can I undo a removal?</summary><p>Yes. Remove keeps the system copy, so Restore brings the app back with its data. Restore points also work. A factory reset brings everything back. To restore a point, you need Bloat Ban and a connection.</p></details>
+<details class="card" id="q5"><summary>What is a ban?</summary><p>Bloat Ban bans every app that you remove. It checks the ban list. It tells you when an app comes back and who installed it. With Pro, it removes the app again by itself.</p></details>
+<details class="card" id="q6"><summary>What is free and what is Pro?</summary><p>Free: the scan, every label and check, remove, turn off and restore any number of apps at the same time, restore points, ban alerts. Pro, paid one time: bans on autopilot, re-apply after updates, Google and phone maker presets, export and import, work profile and other users, background report.</p></details>
+<details class="card" id="q7"><summary>Is Pro a subscription?</summary><p>No. You pay one time through Google Play.</p></details>
+<details class="card" id="q8"><summary>Does it install any apps?</summary><p>No. The Google Play version does not install an app.</p></details>
+<details class="card" id="q9"><summary>Does it send my data anywhere?</summary><p>No. There is no account, no ads, no tracking and no crash reports. Your choices, the ban list and restore points are files on the phone. Bloat Ban can refresh its app list one time a day. In Settings, you choose the network or turn it off.</p></details>
+<details class="card" id="q10"><summary>Where does the app list come from?</summary><p>From Universal Android Debloater Next Generation. Bloat Ban checks it against your phone. The credits are in Settings, About Bloat Ban.</p></details>
+<details class="card" id="q11"><summary>Will it make my phone faster or save battery?</summary><p>Bloat Ban does not promise this. The Background report counts what preinstalled apps ran when you did not open them. It does not say anything about battery or speed.</p></details>
+<details class="card" id="q12"><summary>Why does it need wireless debugging?</summary><p>Android gives this tool to change apps from outside the app. Bloat Ban uses it on this phone only.</p></details>
 <details class="card" id="q13"><summary>It lost the connection after a restart.</summary><p>See <a href="runbook.html#f-restart">Not connected after a restart</a>.</p></details>
 <details class="card" id="q14"><summary>An app came back.</summary><p>See <a href="runbook.html#f-came">An app came back</a>.</p></details>
-<details class="card" id="q15"><summary>What do the Samsung, Xiaomi and OnePlus notes mean?</summary><p>Those makers hide the wireless debugging switch somewhere else. The steps for each are on <a href="https://shizuku.zanoski.com">shizuku.zanoski.com</a>.</p></details>
-<details class="card" id="q16"><summary>Where do I report a bug or ask for a feature?</summary><p>On <a href="report.html">the report page</a>, in the app under Settings, Help, or write to <a href="mailto:support@zanoski.com">support@zanoski.com</a>.</p></details>
+<details class="card" id="q15"><summary>What do the Samsung, Xiaomi and OnePlus notes mean?</summary><p>Those makers put the wireless debugging switch in a different place. The steps for each maker are on <a href="https://shizuku.zanoski.com">shizuku.zanoski.com</a>.</p></details>
+<details class="card" id="q16"><summary>Where do I report a bug or ask for a feature?</summary><p>Use <a href="report.html">the report page</a>, or the app under Settings, Help. You can also write to <a href="mailto:support@zanoski.com">support@zanoski.com</a>.</p></details>
 <details class="card" id="q17"><summary>Who makes it?</summary><p>Marko Zanoski. Bloat Ban is not affiliated with Google, Samsung or any phone maker.</p></details>
 </main>
 <footer>
@@ -53,7 +53,7 @@
     <li><a href="https://github.com/Zanoshky/bloat-ban-app/blob/main/LICENSE">License</a></li>
     <li><a href="mailto:support@zanoski.com">support@zanoski.com</a></li>
   </ul>
-  <p>Guide text and images are shared under CC BY 4.0. The Bloat Ban app itself is proprietary. Made by Marko Zanoski. Bloat Ban is not affiliated with Google, Samsung or any phone maker.</p>
+  <p>CC BY 4.0 covers the guide text and images. The Bloat Ban app is proprietary. Made by Marko Zanoski. Bloat Ban is not affiliated with Google, Samsung or any phone maker.</p>
 </footer>
 </div>
 </body>
