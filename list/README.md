@@ -16,8 +16,9 @@ software under the GNU General Public License, version 3. This edited copy is un
 - `overrides.json` adds a few packages and makes some labels more careful (Careful, Expert or Keep), with the reason.
   Entries it sets carry `"o": 1` in `packages.json`.
 - Since 2026-12-10 the script also reads each Safe entry: when its own text says that removing it breaks a feature,
-  the entry becomes Careful and keeps that sentence as the reason. `reviewed_safe` in `overrides.json` names the
-  entries a person read and left Safe. The script stops if a label would get less careful than before.
+  the entry becomes Careful and keeps that sentence as the reason. Since 2026-12-11 a Safe entry about the SIM, the
+  modem or calling becomes Careful too. `reviewed_safe` in `overrides.json` names the entries a person read and
+  left Safe. The script stops if a label would get less careful than before.
 - `packages.json` is the result, exactly as the app ships it.
 
 To build it again, put UAD-ng's `uad_lists.json` at `research/data/uad_lists.json` beside a `data` folder holding
