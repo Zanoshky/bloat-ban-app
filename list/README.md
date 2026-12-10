@@ -13,8 +13,11 @@ software under the GNU General Public License, version 3. This edited copy is un
 
 - `build_list.py` turns UAD-ng's list into the short form the app reads: Recommended becomes Safe, Advanced becomes
   Careful, Expert stays Expert, Unsafe becomes Keep, and "REMINDER:" in a description becomes "Note:".
-- `overrides.json` adds a few packages and makes some labels more careful (Careful or Keep), with the reason.
+- `overrides.json` adds a few packages and makes some labels more careful (Careful, Expert or Keep), with the reason.
   Entries it sets carry `"o": 1` in `packages.json`.
+- Since 2026-12-10 the script also reads each Safe entry: when its own text says that removing it breaks a feature,
+  the entry becomes Careful and keeps that sentence as the reason. `reviewed_safe` in `overrides.json` names the
+  entries a person read and left Safe. The script stops if a label would get less careful than before.
 - `packages.json` is the result, exactly as the app ships it.
 
 To build it again, put UAD-ng's `uad_lists.json` at `research/data/uad_lists.json` beside a `data` folder holding
