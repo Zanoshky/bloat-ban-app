@@ -102,7 +102,11 @@
     "com.miui.miinput": "Gesture shortcuts in Additional settings. Removing it breaks them.",
     "com.miui.misound": "Earphones settings, the equalizer and the sound mixer for each app. Removing it removes them.",
     "com.miui.mishare.connectivity": "Mi Share. Removing it stops file sharing between nearby Xiaomi, Oppo, Realme and vivo phones.",
-    "com.xiaomi.cameramind": "The AI features of the Xiaomi camera app. Removing it can cause background connection problems."
+    "com.xiaomi.cameramind": "The AI features of the Xiaomi camera app. Removing it can cause background connection problems.",
+    "com.samsung.android.samsungpassautofill": "Autofill for Samsung Pass. On Android 10, removing it took the recent apps and home keys off the navigation bar after a restart (Galaxy A10 report).",
+    "com.mediatek.dataprotection": "MediaTek data protection. It can take part in the encryption of your data. A phone stopped opening apps after MediaTek parts were removed (Redmi 13C report).",
+    "com.mediatek.mdmconfig": "MediaTek MDM config. On MediaTek phones MDM can mean the modem, not only company device management, so it can carry modem settings.",
+    "com.mediatek.thermalmanager": "MediaTek thermal manager. It can take part in keeping the phone cool under load."
   },
   "reviewed_safe": [
     "com.android.cellbroadcastservice.overlay",
