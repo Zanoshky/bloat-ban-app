@@ -41,7 +41,7 @@
 </section>
 
 <section class="card" id="f-restart" aria-labelledby="f-restart-h"><h2 id="f-restart-h">Not connected after a restart</h2>
-<p><b>Why:</b> Android switches wireless debugging off when the phone restarts. Android 10 and 11 lose the tcpip setting.</p><p><b>What to do:</b></p><ol class="steps"><li>Android 12 and newer: switch Wireless debugging on again. You do not need to pair again.</li><li>To skip this step next time, connect one time. Then open <b>Settings, Connection, After a restart</b>. Switch on <b>Turn wireless debugging back on</b>.</li><li>If Android asks <b>Allow wireless debugging on this network</b>, tick <b>Always allow</b>.</li><li>Android 10 and 11: run <code>adb tcpip 5555</code> from a computer again.</li></ol>
+<p><b>Why:</b> Android switches wireless debugging off when the phone restarts. Android 10 and 11 lose the tcpip setting.</p><p><b>What to do:</b></p><ol class="steps"><li>Android 12 and newer: tap <b>Turn wireless debugging on</b> on the Connection page, or switch Wireless debugging on in Developer options. You do not need to pair again.</li><li>To try to skip this step next time, connect one time. Then open <b>Settings, Connection, After a restart</b>. Switch on <b>Turn wireless debugging back on</b>. Android 17 and some phones do not allow it. There you always switch it on yourself.</li><li>If Android asks <b>Allow wireless debugging on this network</b>, tick <b>Always allow</b>.</li><li>Android 10 and 11: run <code>adb tcpip 5555</code> from a computer again.</li></ol>
 </section>
 
 <section class="card" id="f-dev" aria-labelledby="f-dev-h"><h2 id="f-dev-h">Developer options will not open</h2>
